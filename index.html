@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review Mate: reviews with nothing made up</title>
+<meta name="description" content="Add photos, answer five questions, get a review where every sentence shows where it came from.">
+<link rel="stylesheet" href="app/base.css">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<div class="app" data-phase="ask">
+  <div class="stage">
+    <img class="backdrop" alt="">
+    <div class="cam"></div>
+    <svg class="marks" aria-hidden="true"></svg>
+    <header class="tag">
+      <div class="top">
+        <span class="brand"></span>
+        <button class="lang" type="button"></button>
+      </div>
+      <h1></h1>
+      <p class="sub"></p>
+      <div class="mine"><button class="start" type="button"></button><span class="off"></span></div>
+    </header>
+
+    <form class="note ask">
+      <p class="q" id="q"></p>
+      <textarea id="ans" rows="1" maxlength="300" autocomplete="off" aria-labelledby="q"></textarea>
+      <div class="row">
+        <p class="sample"></p>
+        <button type="submit" class="send"></button>
+      </div>
+    </form>
+
+    <form class="note setup" hidden>
+      <p class="q"></p>
+      <div class="picks"></div>
+      <input id="files" class="sr" type="file" accept="image/*" multiple>
+      <label class="field"><span></span><input id="shop" maxlength="40" autocomplete="off"></label>
+      <p class="privacy"></p>
+      <p class="problem" role="alert" hidden></p>
+      <div class="row">
+        <button type="button" class="back"></button>
+        <button type="submit" class="go"></button>
+      </div>
+    </form>
+
+    <div class="note wait" role="status" hidden><p></p><i aria-hidden="true"></i></div>
+
+    <div class="note oops" role="alert" hidden>
+      <p></p>
+      <div class="row">
+        <button type="button" class="back"></button>
+        <button type="button" class="retry"></button>
+      </div>
+    </div>
+
+    <div class="note said" hidden aria-live="polite"></div>
+    <div class="count" hidden></div>
+  </div>
+
+  <section class="sheet" hidden>
+    <p class="paidline" hidden></p>
+    <div class="text"></div>
+    <p class="hint"></p>
+    <label class="paid"><input type="checkbox"><span></span></label>
+    <div class="acts">
+      <button type="button" class="copy"></button>
+      <button type="button" class="restart"></button>
+      <button type="button" class="start"></button>
+    </div>
+  </section>
+</div>
+<script src="config.js"></script>
+<script src="app/story.js"></script>
+<script src="app/flow.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>
